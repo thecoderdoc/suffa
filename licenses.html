@@ -29,6 +29,22 @@
   Yazım tablosu (spelling.json): Tanzil metninin Osmanî ve sade baskılarından üretilmiştir (Tanzil Project, tanzil.net, CC BY 3.0).<br>
   Değişiklik: Model olduğu gibi (ONNX, int8) kullanılır; çıktısı bu tabloyla sade yazıma çevrilir.</p>
 
+  <h2 id="takip">Okuma takibi ve ezber denetimi</h2>
+  <p>Aşağıdaki iki model, okunan yeri canlı takip etmek ve ezberde atlanan kelimeyi bulmak için cihaz üzerinde çalışır. Ses cihazdan çıkmaz.</p>
+
+  <p><strong>Tilawa v3 lite.</strong><br>
+  Yaratıcı: yazinsai (github.com/yazinsai/tilawa).<br>
+  Model lisansı: <a rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a><br>
+  Yazılım (@tilawa/core): <a rel="noopener" href="licenses/mit-tilawa.txt">MIT License</a>, Copyright (c) 2026 yazinsai<br>
+  Eğitim verisi (model belgesinde bildirilen): tarteel-ai/tlog (Tarteel, CC BY 4.0); Salama1429/tarteel-ai-everyayah-Quran, azizbekphd/ikhlas_recitations, obadx/muaalem-annotated-v3, obadx/qdat, sobolev210/quran-recitation-errors (MIT); fawazahmed0/quran-audio (CC0 1.0); rabah2026/Quran-Ayah-Corpus, zaibihassan/Quranic-Recitation-Data (Apache 2.0); gönüllü katılımcı kayıtları. Mimari: k2-fsa icefall (Apache 2.0). Fonem referansı Tanzil metninden quran-transcript (MIT) ile üretilmiştir.<br>
+  Değişiklik: Model ve referans olduğu gibi kullanılır (ONNX, int8). Tilawa'nın yazılımı Suffa'nın kendi model çalıştırıcısına bağlanmıştır; kullanım verisi Tilawa'ya gönderilmez.</p>
+
+  <p><strong>Quran Recitation Align v2.</strong><br>
+  Yaratıcı: ridloabelian (huggingface.co/ridloabelian/quran-recitation-align-v2-onnx).<br>
+  Lisans: <a rel="noopener" href="licenses/apache-2.0.txt">Apache License 2.0</a><br>
+  Temel model: OpenAI Whisper Base (MIT)<br>
+  Değişiklik: Model olduğu gibi kullanılır (ONNX, int8); ses özelliği çıkarımı ve hizalama yazılımı modelin örnek kodundan JavaScript'e aktarılmıştır.</p>
+
   <p>Aşağıdaki iki model 2026 Aralık öncesi sürümlerde kullanılıyordu:</p>
 
   <p><strong>Ücretsiz sürüm: Tarteel Whisper Base Arabic Quran.</strong><br>
@@ -57,6 +73,22 @@
   Training data (as stated on the model card): tarteel-ai/tlog, CC BY 4.0<br>
   Spelling table (spelling.json): derived from the Uthmani and simple editions of the Tanzil text (Tanzil Project, tanzil.net, CC BY 3.0).<br>
   Changes: The model is used as published (ONNX, int8); its output is converted to standard spelling with this table.</p>
+
+  <h2>Recitation following and memorization check</h2>
+  <p>The two models below run on the device to follow the place being recited live and to find a word skipped from memory. Audio does not leave the device.</p>
+
+  <p><strong>Tilawa v3 lite.</strong><br>
+  Creator: yazinsai (github.com/yazinsai/tilawa).<br>
+  Model license: <a rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a><br>
+  Software (@tilawa/core): <a rel="noopener" href="licenses/mit-tilawa.txt">MIT License</a>, Copyright (c) 2026 yazinsai<br>
+  Training data (as stated in the model documentation): tarteel-ai/tlog (Tarteel, CC BY 4.0); Salama1429/tarteel-ai-everyayah-Quran, azizbekphd/ikhlas_recitations, obadx/muaalem-annotated-v3, obadx/qdat, sobolev210/quran-recitation-errors (MIT); fawazahmed0/quran-audio (CC0 1.0); rabah2026/Quran-Ayah-Corpus, zaibihassan/Quranic-Recitation-Data (Apache 2.0); consented contributor recordings. Architecture: k2-fsa icefall (Apache 2.0). The phoneme reference is derived from the Tanzil text with quran-transcript (MIT).<br>
+  Changes: The model and reference are used as published (ONNX, int8). The Tilawa software is connected to Suffa's own model runner; no usage data is sent to Tilawa.</p>
+
+  <p><strong>Quran Recitation Align v2.</strong><br>
+  Creator: ridloabelian (huggingface.co/ridloabelian/quran-recitation-align-v2-onnx).<br>
+  License: <a rel="noopener" href="licenses/apache-2.0.txt">Apache License 2.0</a><br>
+  Base model: OpenAI Whisper Base (MIT)<br>
+  Changes: The model is used as published (ONNX, int8); the audio feature and alignment code is ported to JavaScript from the model's example code.</p>
 
   <p>The two models below were used in versions before December 2026:</p>
 
