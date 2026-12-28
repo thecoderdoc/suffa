@@ -24,7 +24,7 @@
 
   <h2>1. Toplamadığımız veriler</h2>
   <ul>
-    <li><strong>Hassas veya kesin konum (GPS):</strong> toplanmaz. Namaz vakitleri için yalnızca seçtiğiniz şehir (il düzeyi) ve cihazınızın bölge kodu (ör. "TR") kullanılır. Konum izni verirseniz konum yalnızca cihazınızda, şehri seçmek için kullanılır ve sunucuya gönderilmez.</li>
+    <li><strong>Hassas veya kesin konum (GPS):</strong> Suffa sunucularında toplanmaz (görevli başvurusunda paylaştığınız cami konumu dışında). Namaz vakitleri için yalnızca seçtiğiniz şehir (il düzeyi) ve cihazınızın bölge kodu (ör. "TR") kullanılır. Konum izni verirseniz konumunuz şehrinizi seçmek ve kıble yönünü göstermek için cihazınızda kullanılır. Yakındaki camiler için yapılan aktarım "Camiler ve Etkinlikler" bölümünde anlatılır.</li>
     <li><strong>Kişi listesi ve takvim:</strong> erişilmez. Arkadaş bulmak için rehberiniz taranmaz.</li>
     <li><strong>Fotoğraflar:</strong> yalnızca kamerayla çekerseniz ya da galeriden bir fotoğraf seçerseniz, âyet veya hadisi bulmak için fotoğraf cihazınızda okunur. Fotoğraf ve okunan metin sunucuya gönderilmez ve kaydedilmez. Galerinizin geri kalanına erişilmez.</li>
     <li><strong>Mikrofon kayıtlarının içeriği:</strong> "Ayeti Bul" özelliğinde ses cihazınızda işlenir; ses kaydı veya transkript sunucuya gönderilmez. Yalnızca dinleme süresi ve bir eşleşme bulunup bulunmadığı kaydedilir.</li>
@@ -93,7 +93,7 @@
   </ul>
 
   <h3>g) Camiler ve Etkinlikler (isteğe bağlı)</h3>
-  <p>Etkinlikleri hesap açmadan görebilirsiniz. Yakındaki cami ve etkinlikleri getirmek için konumunuzdan hesaplanan yaklaşık bölge sorguda kullanılır; konumunuz hesabınıza kaydedilmez.</p>
+  <p>Etkinlikleri hesap açmadan görebilirsiniz. Yakındaki cami ve etkinlikleri getirmek için konumunuzdan hesaplanan yaklaşık bölge sorguda kullanılır; konumunuz hesabınıza kaydedilmez. Yakındaki camileri bulmak için, yaklaşık 1 km'ye yuvarlanmış konumunuz OpenStreetMap verisi sunan Overpass hizmetine (Private.coffee, Avusturya) gönderilir. Hesap ya da cihaz kimliğiniz gönderilmez; her internet isteğinde olduğu gibi IP adresiniz bu hizmete ulaşır. Hizmet yanıt vermezse arama, konumunuzla Apple Haritalar üzerinden yapılır. Bir camiye dokunduğunuzda fotoğrafı Wikimedia'dan istenir; bu istekte konumunuz bulunmaz. Cami listesi yalnız telefonunuzda, en fazla bir hafta saklanır. Konum iznini cihaz ayarlarından geri alabilirsiniz.</p>
   <table>
     <tr><th>Veri</th><th>Kimler görebilir</th></tr>
     <tr><td>Görevli başvurusu (yalnız başvurursanız): ad soyad, görev (imam, müezzin, dernek), telefon numarası, cami adı, ilçe ve caminin konumu</td><td>Yalnız siz ve Suffa ekibi. Telefon numarası, başvuru reddedilirse ya da yetki geri alınırsa silinir</td></tr>
@@ -105,7 +105,7 @@
   <ul>
     <li>Kullanım verisi, hesap bilgileri ve sosyal veriler <strong>Google Firebase</strong> (Cloud Firestore / Authentication, Avrupa bölgesi) altyapısında saklanır.</li>
     <li>Veriler yalnızca Suffa ekibi tarafından hizmeti sunmak, toplu istatistik, güvenlik ve destek amacıyla kullanılır; satılmaz. Reklamlar 2(d) bölümünde açıklanmıştır.</li>
-    <li>Uygulama, içerik sağlamak için üçüncü taraf içerik sunucularına ağ isteği yapar (tilavet sesi, namaz vakitleri ve hadis veritabanı dosyaları için). Bu isteklerde kimliğinizi belirleyen veri gönderilmez.</li>
+    <li>Uygulama, içerik sağlamak için üçüncü taraf içerik sunucularına ağ isteği yapar (tilavet sesi, namaz vakitleri ve hadis veritabanı dosyaları, cami bilgileri ve fotoğrafları için). Bu isteklerde kimliğinizi belirleyen veri gönderilmez.</li>
     <li>Yasal zorunluluk hâlinde yetkili makamlarla paylaşım yapılabilir.</li>
   </ul>
 
@@ -135,7 +135,7 @@
 
   <h2>1. What we do not collect</h2>
   <ul>
-    <li><strong>Precise location (GPS):</strong> never collected. Prayer times use only the city you select and your device's region code (e.g. "TR"). If you grant location permission, it is used only on your device to pick a city and is not sent to any server.</li>
+    <li><strong>Precise location (GPS):</strong> not collected on Suffa servers (except the mosque location you share in a staff application). Prayer times use only the city you select and your device's region code (e.g. "TR"). If you grant location permission, your location is used on your device to pick your city and show the qibla direction. The transfer made for nearby mosques is described in the mosques and events section.</li>
     <li><strong>Contacts and calendar:</strong> not accessed. Your address book is never scanned to find friends.</li>
     <li><strong>Photos:</strong> only if you take a picture or pick one from your library, the photo is read on your device to find a verse or hadith. The photo and the recognized text are not sent to a server and are not stored. The rest of your library is not accessed.</li>
     <li><strong>Microphone content:</strong> in "Find the Verse", audio is processed on your device; no recording or transcript is uploaded. Only the listening duration and whether a match was found are recorded.</li>
@@ -203,7 +203,7 @@
   </ul>
 
   <h3>g) Mosques and Events (optional)</h3>
-  <p>You can view events without an account. To fetch nearby mosques and events, an approximate area derived from your location is used in the query; your location is not saved to your account.</p>
+  <p>You can view events without an account. To fetch nearby mosques and events, an approximate area derived from your location is used in the query; your location is not saved to your account. To find nearby mosques, your location rounded to about 1 km is sent to an Overpass service providing OpenStreetMap data (Private.coffee, Austria). No account or device identifier is sent; as with any internet request, your IP address reaches this service. If it does not respond, the search uses your location through Apple Maps. When you tap a mosque, its photo is requested from Wikimedia; that request does not contain your location. The mosque list is kept only on your phone, for up to a week. You can withdraw location permission in your device settings.</p>
   <table>
     <tr><th>Data</th><th>Who can see it</th></tr>
     <tr><td>Staff application (only if you apply): full name, role (imam, muezzin, association), phone number, mosque name, district and the mosque's location</td><td>Only you and the Suffa team. The phone number is deleted if the application is rejected or the permission is revoked</td></tr>
@@ -215,7 +215,7 @@
   <ul>
     <li>Usage data, account information and social data are stored on <strong>Google Firebase</strong> (Cloud Firestore / Authentication, EU region).</li>
     <li>Data is used only by the Suffa team to run the service, for aggregate statistics, safety and support; it is never sold. Ads are described in section 2(d).</li>
-    <li>The App makes network requests to third-party content servers (for recitation audio, prayer times and hadith database files). These requests carry no identifying data.</li>
+    <li>The App makes network requests to third-party content servers (for recitation audio, prayer times and hadith database files, mosque details and photos). These requests carry no identifying data.</li>
     <li>Data may be disclosed where required by law.</li>
   </ul>
 
